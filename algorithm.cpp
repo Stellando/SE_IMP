@@ -34,7 +34,7 @@ void SearchEconomicsAlgorithm::RunSE(int dimension, int numSearchers, int numReg
     parameters.minValue = minVal;
     parameters.maxValue = maxVal;
     parameters.isBinaryProblem = true;
-    parameters.goodsPerRegion = 2; // 強制設定為 2，符合您的需求
+    parameters.goodsPerRegion = 2; // 每個區域維護兩個商品 (解)
     functionNumber = funcNum;
     
     cout << "Starting Improved SE Algorithm (UCB + Targeted Crossover)..." << endl;
@@ -267,7 +267,7 @@ void SearchEconomicsAlgorithm::visionSearch() {
 // ==================== 期望值計算 (UCB + Average Fitness) ====================
 
 double SearchEconomicsAlgorithm::calculateExpectedValue(int searcherIdx, int regionIdx) {
-    // 實作您要求的公式：UCB (加法)
+    // 實作公式：UCB (加法)
     // E = 品質項 + 探索項
     
     // 1. 品質項 (Exploitation): 區域內兩個解的平均結果
